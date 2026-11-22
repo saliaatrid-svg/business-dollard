@@ -20,7 +20,7 @@ Je suis consultante indépendante, diplômée d'État aide-soignante et ancienne
 
 **Mes engagements :** confidentialité et RGPD, respect de la personne, procédure d'alerte définie avec vous avant la première visite.
 
-**Zone :** sud-ouest marnais (Marne), missions ponctuelles ailleurs en France et en outre-mer.
+**Zone :** toute la France, y compris les missions ponctuelles en outre-mer. Frais de déplacement et d'hébergement à la charge de la structure, selon un budget validé à l'avance.
 
 ## Compétences (mots-clés)
 Satisfaction client, enquêtes de satisfaction, qualité de service, aide à domicile, SAAD, services autonomie à domicile, personnes âgées, bientraitance, comptes rendus, démarche qualité
