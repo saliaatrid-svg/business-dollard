@@ -5,10 +5,12 @@
 ## Titre du profil (une ligne)
 **Consultante qualité et satisfaction en services à domicile**
 
+*Sous-titre :* Visites à domicile de satisfaction, en complément de vos enquêtes
+
 *Variante :* Visites de satisfaction à domicile pour services d'aide à domicile (CIAS, CCAS, associations)
 
 ## Présentation (à copier)
-Je suis consultante indépendante, diplômée d'État aide-soignante et ancienne responsable de secteur en aide à domicile, où j'ai réalisé pendant un an, environ deux fois par semaine, des visites à domicile de suivi qualité. J'aide les services d'aide à domicile à recueillir l'avis réel de leurs bénéficiaires, en particulier de ceux qui répondent peu aux questionnaires papier.
+Je suis consultante indépendante, diplômée d'État aide-soignante et ancienne responsable de secteur en aide à domicile, où j'ai réalisé pendant un an, environ deux fois par semaine, des visites à domicile de suivi qualité. Je complète vos questionnaires de satisfaction par des visites à domicile auprès des bénéficiaires, notamment ceux qui répondent peu ou qui ont besoin d'aide pour répondre. Je ne suis pas référente qualité : je ne pilote ni la démarche qualité, ni la certification, ni l'évaluation HAS. Je recueille l'avis des bénéficiaires et je remets des constats.
 
 **Ma mission :** je me rends au domicile des bénéficiaires, avec leur accord, pour un entretien de 30 à 45 minutes. Vous recevez un compte rendu écrit par visite, une synthèse par secteur et des pistes d'amélioration. Je vous signale immédiatement toute situation préoccupante.
 

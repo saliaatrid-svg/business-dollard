@@ -2,6 +2,7 @@
 
 **Prestataire**
 Salia Atrid, consultante qualité et satisfaction en services à domicile, micro-entrepreneur
+*Visites à domicile de satisfaction, en complément de vos enquêtes*
 [Adresse] · [Téléphone] · [Mail]
 SIRET : [___]
 TVA non applicable, article 293 B du CGI *(à confirmer, notamment pour l'outre-mer)*
@@ -13,7 +14,7 @@ TVA non applicable, article 293 B du CGI *(à confirmer, notamment pour l'outre-
 
 **Date du devis :** ____ / ____ / ______  **Validité :** [30] jours
 
-**Objet :** Visites à domicile qualité et satisfaction auprès des bénéficiaires du service, avec questionnaire, compte rendu écrit et synthèse. Cette prestation complète la démarche qualité du service. Elle ne remplace pas l'évaluation externe obligatoire (HAS/COFRAC).
+**Objet :** Je complète vos questionnaires de satisfaction par des visites à domicile auprès des bénéficiaires, notamment ceux qui répondent peu ou qui ont besoin d'aide pour répondre. Visites à domicile qualité et satisfaction auprès des bénéficiaires du service, avec questionnaire, compte rendu écrit et synthèse. Cette prestation complète la démarche qualité du service. Elle ne remplace pas l'évaluation externe obligatoire (HAS/COFRAC).
 
 ---
 

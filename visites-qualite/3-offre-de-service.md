@@ -1,6 +1,7 @@
 # Visites à domicile qualité et satisfaction
 
-**Salia Atrid, consultante qualité et satisfaction en services à domicile** : prestation externalisée pour les structures d'aide à domicile
+**Salia Atrid, consultante qualité et satisfaction en services à domicile**
+*Visites à domicile de satisfaction, en complément de vos enquêtes*
 Sud-ouest marnais (Marne)
 
 ---
@@ -11,6 +12,8 @@ Vos équipes manquent de temps pour aller voir chaque bénéficiaire et recueill
 Les questionnaires envoyés par courrier ou remis par les intervenants atteignent mal les personnes isolées, fragiles ou qui ont du mal à écrire. Une visite à domicile leur permet de s’exprimer librement, auprès d’une personne extérieure au service.
 
 ## Ma prestation
+Je complète vos questionnaires de satisfaction par des visites à domicile auprès des bénéficiaires, notamment ceux qui répondent peu ou qui ont besoin d'aide pour répondre.
+
 
 Ma prestation **complète votre enquête de satisfaction** : elle cible en priorité les bénéficiaires qui répondent peu aux questionnaires.
 

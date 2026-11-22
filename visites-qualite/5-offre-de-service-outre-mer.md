@@ -1,6 +1,7 @@
 # Visites à domicile qualité et satisfaction : version Outre-mer
 
 **Salia Atrid, consultante qualité et satisfaction en services à domicile**
+*Visites à domicile de satisfaction, en complément de vos enquêtes*
 Guadeloupe · Martinique · Guyane · La Réunion *(garder les territoires visés)*
 
 ---
@@ -9,6 +10,8 @@ Guadeloupe · Martinique · Guyane · La Réunion *(garder les territoires visé
 Les services d'aide à domicile ont l'obligation de suivre la satisfaction de leurs bénéficiaires, mais les questionnaires envoyés par courrier ou remis par les intervenants atteignent mal les personnes isolées, fragiles ou qui ont du mal à écrire. Sur un territoire où les distances, les communes isolées et les habitudes locales comptent, la visite à domicile donne la parole à ceux qui répondent le moins.
 
 ## Ma prestation
+Je complète vos questionnaires de satisfaction par des visites à domicile auprès des bénéficiaires, notamment ceux qui répondent peu ou qui ont besoin d'aide pour répondre.
+
 Je complète votre enquête de satisfaction. Pour le compte de votre service, je me rends chez vos bénéficiaires, avec leur accord, pour :
 - un entretien de 30 à 45 minutes, mené dans la langue de la personne (français ou créole, **[à confirmer selon votre maîtrise]**) ;
 - un **questionnaire détaillé** (ponctualité, qualité des tâches, relation avec l'intervenant et avec le service, sécurité et bientraitance, satisfaction globale) ;
