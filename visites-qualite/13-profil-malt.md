@@ -22,6 +22,8 @@ Je suis consultante indépendante, diplômée d'État aide-soignante et ancienne
 
 **Zone :** toute la France, y compris les missions ponctuelles en outre-mer. Frais de déplacement et d'hébergement à la charge de la structure, selon un budget validé à l'avance.
 
+**Missions regroupées :** pour limiter les frais, je regroupe les visites sur une période définie (une à deux semaines) dans un même secteur, avec des rendez-vous organisés à l'avance avec votre équipe. Plusieurs structures d'un même territoire peuvent partager les frais de déplacement. Le compte rendu, la synthèse et le bilan se font à distance, par téléphone ou en visioconférence.
+
 ## Compétences (mots-clés)
 Satisfaction client, enquêtes de satisfaction, qualité de service, aide à domicile, SAAD, services autonomie à domicile, personnes âgées, bientraitance, comptes rendus, démarche qualité
 
