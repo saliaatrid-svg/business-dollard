@@ -19,7 +19,7 @@ Règle de sécurité : **n'appliquez pas la hausse à un client qui n'a pas sign
 ## 2. Nouvelle grille (à compléter)
 | Prestation | Tarif actuel | Tarif au 01/01/2027 |
 |---|---|---|
-| Heure de service à domicile (entretien, repas, courses, repassage, jardinage) | 31,12 € (HT ou TTC : à préciser) | [__ €] |
+| Heure de service à domicile (entretien, repas, courses, repassage, jardinage) | 32,12 € (HT ou TTC : à préciser) | [__ €] |
 | Garde d'enfants de plus de 3 ans | [__ €] | [__ €] |
 | Frais de déplacement | [__ €] | [__ €] |
 | Mandataire : ouverture de dossier | 24 € (à confirmer) | [__ €] |
